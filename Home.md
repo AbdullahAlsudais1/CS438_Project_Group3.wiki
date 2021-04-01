@@ -8,10 +8,10 @@ Quiz App
 By:
 
 ***
-Abdullah Sulaiman Alsudais	 (438012355)
-Abdulrahman Saad Alsakran	 (438011736)
-Ibrahim Faiz Babgi               (438011611)
-Abdulmalik AlNajidi              (43       )
+* Abdullah Sulaiman Alsudais	 (438012355)
+* Abdulrahman Saad Alsakran	 (438011736)
+* Ibrahim Faiz Babgi               (438011611)
+* Abdulmalik AlNajidi              (43       )
 
 
 Supervisor: Dr. Abdulrahman alosaimy
