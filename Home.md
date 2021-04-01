@@ -1,13 +1,15 @@
 Al-Imam Muhammad Ibn Saud Islamic University 
 College of Computer and Information Sciences
 Department of Computer Science
-Second-term 1442/2021
+> Second-term 1442/2021
 Internet Technologies(CS438)
+
+***
 
 Quiz App
 By:
 
-***
+
 * Abdullah Sulaiman Alsudais	 (438012355)
 * Abdulrahman Saad Alsakran	 (438011736)
 * Ibrahim Faiz Babgi               (438011611)
