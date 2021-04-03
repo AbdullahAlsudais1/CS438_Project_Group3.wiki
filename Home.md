@@ -17,18 +17,10 @@ By:
 Supervisor: Dr. Abdulrahman alosaimy
 
 
-# Table of content
-- **[Overview](#overview)**
-- **[User Interaction](#User-Interaction)**
-- **[Web application testing](#Web-application-testing)**
-
-
-
-
-
-
-
-
-
 
 > Spring - Monday, April 5, 2021
+
+# Table of content
+- Overview
+- User Interaction
+- Web application testing
